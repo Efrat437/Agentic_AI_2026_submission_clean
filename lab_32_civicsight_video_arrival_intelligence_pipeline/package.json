@@ -1,0 +1,30 @@
+{
+  "name": "lab-32-civicsight-video-arrival-intelligence-pipeline",
+  "version": "1.0.0",
+  "description": "CivicSight Video Arrival Intelligence Pipeline - Full Stack (Python FastAPI backend + React/Vite client)",
+  "private": true,
+  "scripts": {
+    "install:client": "cd client && npm install",
+    "install:all": "npm run install:client",
+    "dev:client": "cd client && npm run dev",
+    "dev:backend": "cd backend && uvicorn app.main:app --reload --host 0.0.0.0 --port 8000",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:client\"",
+    "build:client": "cd client && npm run build",
+    "build": "npm run build:client",
+    "start:backend": "cd backend && uvicorn app.main:app --host 0.0.0.0 --port 8000",
+    "start:client": "cd client && npm run preview",
+    "start": "concurrently \"npm run start:backend\" \"npm run start:client\"",
+    "install:python": "cd backend && pip install -r requirements.txt"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "python": ">=3.12.0"
+  },
+  "workspaces": [
+    "client"
+  ],
+  "readme": "Run 'npm run install:all' then 'npm run install:python' then 'npm run dev'"
+}
