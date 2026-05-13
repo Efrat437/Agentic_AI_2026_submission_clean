@@ -1,0 +1,12 @@
+﻿{
+  "name": "Agentic_AI_2026_submission",
+  "version": "1.0.0",
+  "description": "Lab 32 CivicSight + RAG_PROJECT Submission",
+  "private": true,
+  "workspaces": [
+    "lab_32_civicsight_video_arrival_intelligence_pipeline/backend",
+    "lab_32_civicsight_video_arrival_intelligence_pipeline/client",
+    "lab_4_RAG/RAG_PROJECT"
+  ],
+  "note": "See package.json files in each workspace folder"
+}
